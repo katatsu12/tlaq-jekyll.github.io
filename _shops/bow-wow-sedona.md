@@ -5,7 +5,12 @@ title: Bow Wow Sedona
 subtitle: Fashion accessories, health & nutrition for pets
 suite: A14
 phone: '9282517969'
-coordinates: "-111.7633758, 34.863266"
-image: "/assets/images/stores/bow-wow-sedona.webp"
+website: ''
+coordinates: -111.7633758, 34.863266
+image: /assets/images/stores/bow-wow-sedona.webp
+facebook: ''
+instagram: ''
+location: ''
 ---
-Offering the finest in fashion accessories, health, & nutrition for the quad pet set.
+
+Offering the finest in fashion accessories, health, & nutrition for the quad pet setx.
